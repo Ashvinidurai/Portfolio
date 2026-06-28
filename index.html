@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashvini A — Server Administrator Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        newsreader: ['Newsreader', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-grid">
+
+    <!-- Background Glow -->
+    <div class="fixed inset-0 pointer-events-none z-0">
+        <div class="absolute top-[-200px] left-1/2 -translate-x-1/2 w-[1000px] h-[600px] rounded-full"
+             style="background: rgba(16,185,129,0.04); filter: blur(100px);"></div>
+        <div class="absolute bottom-[-300px] right-[-200px] w-[600px] h-[600px] rounded-full"
+             style="background: rgba(16,185,129,0.03); filter: blur(120px);"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 nav-glass rounded-full px-2 py-2">
+        <div class="flex items-center gap-1">
+            <a href="#hero" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">Home</a>
+            <a href="#about" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">About</a>
+            <a href="#education" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">Education</a>
+            <a href="#skills" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">Skills</a>
+            <a href="#projects" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">Projects</a>
+            <a href="#experience" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">Experience</a>
+            <a href="#certifications" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-full hover:bg-white/5 transition-all duration-300">Certifications</a>
+            <a href="#contact" class="nav-link px-5 py-2 text-sm font-medium text-black bg-white rounded-full hover:bg-emerald-400 transition-all duration-300">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 nav-glass rounded-full px-2 py-2 flex items-center gap-1">
+        <a href="#hero" class="p-2.5 rounded-full text-white/70 hover:text-white hover:bg-white/5 transition-all"><span class="iconify" data-icon="mdi:home" data-width="20"></span></a>
+        <a href="#about" class="p-2.5 rounded-full text-white/70 hover:text-white hover:bg-white/5 transition-all"><span class="iconify" data-icon="mdi:account" data-width="20"></span></a>
+        <a href="#skills" class="p-2.5 rounded-full text-white/70 hover:text-white hover:bg-white/5 transition-all"><span class="iconify" data-icon="mdi:cog" data-width="20"></span></a>
+        <a href="#projects" class="p-2.5 rounded-full text-white/70 hover:text-white hover:bg-white/5 transition-all"><span class="iconify" data-icon="mdi:folder-outline" data-width="20"></span></a>
+        <a href="#contact" class="p-2.5 rounded-full bg-emerald-500 text-white transition-all"><span class="iconify" data-icon="mdi:email" data-width="20"></span></a>
+    </div>
+
+    <!-- ===== 1. HERO ===== -->
+    <section id="hero" class="min-h-screen flex flex-col items-center justify-center px-6 relative">
+        <div class="text-center max-w-4xl mx-auto">
+            <div class="clip-reveal clip-delay-1 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 mb-8">
+                <span class="iconify text-emerald-400" data-icon="mdi:hand-wave" data-width="16"></span>
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-wider">Welcome</span>
+            </div>
+
+            <h1 class="clip-reveal clip-delay-2 font-newsreader font-light tracking-tighter text-gradient leading-[1.05]"
+                style="font-size: clamp(3rem, 8vw, 7rem);">
+                Ashvini A
+            </h1>
+
+            <div class="clip-reveal clip-delay-3 mt-5 flex items-center justify-center gap-3">
+                <span class="w-8 h-px bg-emerald-500/50"></span>
+                <p class="text-base md:text-lg text-white/65 font-light">Associate Server Administrator <span class="text-emerald-400">|</span> Aspiring DevOps Engineer</p>
+                <span class="w-8 h-px bg-emerald-500/50"></span>
+            </div>
+
+            <p class="clip-reveal clip-delay-5 mt-6 text-white/50 font-light text-sm md:text-base max-w-xl mx-auto leading-relaxed">
+                Building reliable infrastructure, automating deployments, and continuously learning to solve real-world challenges.
+            </p>
+
+            <div class="clip-reveal clip-delay-5 mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contact"
+                   class="group px-8 py-4 bg-emerald-500 text-black font-medium rounded-full text-sm hover:bg-emerald-400 transition-all duration-300 hover:shadow-lg hover:shadow-emerald-500/20 flex items-center gap-2">
+                    Get in Touch
+                    <span class="iconify group-hover:translate-x-1 transition-transform duration-300" data-icon="mdi:arrow-right" data-width="18"></span>
+                </a>
+                <a href="#projects"
+                   class="px-8 py-4 border border-white/10 text-white/80 font-medium rounded-full text-sm hover:bg-white/5 hover:text-white transition-all duration-300">
+                    View Projects
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40">
+            <span class="text-xs tracking-widest uppercase">Scroll</span>
+            <div class="w-5 h-8 border border-white/30 rounded-full flex justify-center pt-1.5">
+                <div class="w-1 h-2 bg-white/60 rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 2. ABOUT ===== -->
+    <section id="about" class="py-32 px-6 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">About Me</span>
+                <div class="mt-8 space-y-4 text-white/75 font-light leading-relaxed text-[15px]">
+                    <p>
+                        I'm <span class="text-white/95 font-medium">Ashvini A</span>, an <span class="text-white/95 font-medium">Associate Server Administrator</span> with <span class="text-white/95 font-medium">2 years of hands-on experience</span> in Linux server administration, DNS management, and AWS cloud services. I specialize in configuring, monitoring, and troubleshooting Linux servers to ensure secure, reliable, and high-performing production environments.
+                    </p>
+                    <p>
+                        In my current role at <span class="text-emerald-400">Vintorix Private Limited</span>, I manage Linux servers, configure DNS records (A, MX, CNAME, SPF, DKIM, and DMARC), administer user access and security policies, and support production infrastructure. I also work with AWS services, including <span class="text-white/95">EC2, S3, Route 53, IAM, and Security Groups</span>, to help manage and maintain cloud-based environments.
+                    </p>
+                    <p>
+                        Beyond my professional responsibilities, I am passionate about <span class="text-white/95 font-medium">DevOps</span> and continuously enhance my skills by building hands-on projects using <span class="text-white/95">Git, GitHub, Docker, Docker Compose, Jenkins, Bash scripting, and Python</span>. I enjoy exploring virtualization technologies, automating deployment workflows, and creating practical solutions that improve system reliability and operational efficiency.
+                    </p>
+                    <p>
+                        I hold a <span class="text-white/95 font-medium">Bachelor of Engineering in Computer Science and Engineering</span> from <span class="text-white/95">Anna University</span> and have earned certifications including <span class="text-emerald-400">CCNA v7: Introduction to Networks</span> and <span class="text-emerald-400">Basic Concepts of DevOps</span>. I am committed to continuous learning and aspire to grow as a <span class="text-white/95 font-medium">DevOps Engineer</span>, contributing to scalable, secure, and automated infrastructure solutions.
+                    </p>
+                </div>
+
+                <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-white/[0.03] rounded-2xl p-5 border border-white/5 card-hover">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="iconify text-emerald-400" data-icon="mdi:server-security" data-width="20"></span>
+                            <span class="text-sm font-medium text-white/85">Current Role</span>
+                        </div>
+                        <p class="text-xs text-white/65 leading-relaxed">Linux server management, DNS administration, and production infrastructure monitoring at Vintorix</p>
+                    </div>
+                    <div class="bg-white/[0.03] rounded-2xl p-5 border border-white/5 card-hover">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="iconify text-emerald-400" data-icon="mdi:trending-up" data-width="20"></span>
+                            <span class="text-sm font-medium text-white/85">Growing Into</span>
+                        </div>
+                        <p class="text-xs text-white/65 leading-relaxed">DevOps engineering, virtualization with VMware, Docker, Jenkins, CI/CD pipelines, and AWS cloud services</p>
+                    </div>
+                    <div class="bg-white/[0.03] rounded-2xl p-5 border border-white/5 card-hover">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="iconify text-emerald-400" data-icon="mdi:target" data-width="20"></span>
+                            <span class="text-sm font-medium text-white/85">My Goal</span>
+                        </div>
+                        <p class="text-xs text-white/65 leading-relaxed">Become a full-stack DevOps Engineer building automated, scalable infrastructure solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 3. EDUCATION ===== -->
+    <section id="education" class="py-32 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20 reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">Academic Background</span>
+                <h2 class="mt-4 text-3xl md:text-5xl font-newsreader font-light tracking-tight text-gradient">
+                    Education
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 rounded-full bg-emerald-500/5 -translate-y-1/2 translate-x-1/2 group-hover:bg-emerald-500/10 transition-colors duration-700"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center mb-6">
+                            <span class="iconify text-emerald-400" data-icon="mdi:school" data-width="26"></span>
+                        </div>
+                        <h3 class="text-xl font-medium text-white">Bachelor of Engineering</h3>
+                        <p class="text-emerald-400 mt-1 text-sm font-medium">Computer Science and Engineering</p>
+                        <div class="mt-4 flex items-start gap-2 text-white/65 text-sm">
+                            <span class="iconify mt-0.5 flex-shrink-0" data-icon="mdi:map-marker-outline" data-width="16"></span>
+                            <span>Dr. G.U. Pope College of Engineering, Thoothukudi</span>
+                        </div>
+                        <div class="mt-2 flex items-center gap-2 text-white/55 text-sm">
+                            <span class="iconify" data-icon="mdi:calendar-range" data-width="16"></span>
+                            Affiliated to Anna University &bull; 2020 – 2024
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 rounded-full bg-emerald-500/5 -translate-y-1/2 translate-x-1/2 group-hover:bg-emerald-500/10 transition-colors duration-700"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center mb-6">
+                            <span class="iconify text-emerald-400" data-icon="mdi:book-open-variant" data-width="26"></span>
+                        </div>
+                        <h3 class="text-xl font-medium text-white">Higher Secondary School</h3>
+                        <p class="text-emerald-400 mt-1 text-sm font-medium">Computer Science</p>
+                        <div class="mt-4 flex items-start gap-2 text-white/65 text-sm">
+                            <span class="iconify mt-0.5 flex-shrink-0" data-icon="mdi:map-marker-outline" data-width="16"></span>
+                            <span>Victoria Girls' Hr. Sec. School, Thoothukudi</span>
+                        </div>
+                        <div class="mt-2 flex items-center gap-2 text-white/55 text-sm">
+                            <span class="iconify" data-icon="mdi:calendar-range" data-width="16"></span>
+                            2018 – 2020
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 4. SKILLS ===== -->
+    <section id="skills" class="py-32 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20 reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">Expertise</span>
+                <h2 class="mt-4 text-3xl md:text-5xl font-newsreader font-light tracking-tight text-gradient">
+                    Skills
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                            <span class="iconify text-emerald-400" data-icon="mdi:server" data-width="22"></span>
+                        </div>
+                        <h3 class="text-lg font-medium text-white">Technical Skills</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Linux Server Administration</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Server Monitoring & Management</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Networking (TCP/IP, DNS, DHCP)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Docker & Containerization</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Shell Scripting (Bash)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Troubleshooting & Debugging</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Firewall & Security Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                            <span class="iconify text-emerald-400" data-icon="mdi:wrench" data-width="22"></span>
+                        </div>
+                        <h3 class="text-lg font-medium text-white">Tools & Technologies</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Linux (CentOS / AlmaLinux / Rocky Linux)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Bash / Shell</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">SSH, SCP</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">iptables / Firewall</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Docker</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Jenkins</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Git & GitHub</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Virtualization — VMware</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                            <span class="iconify text-emerald-400" data-icon="mdi:head-lightbulb" data-width="22"></span>
+                        </div>
+                        <h3 class="text-lg font-medium text-white">Soft Skills</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Problem Solving</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Team Collaboration</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Analytical Thinking</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Communication</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0"></div>
+                            <span class="text-sm text-white/75">Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 5. PROJECTS ===== -->
+    <section id="projects" class="py-32 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20 reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">What I've Built</span>
+                <h2 class="mt-4 text-3xl md:text-5xl font-newsreader font-light tracking-tight text-gradient">
+                    Projects
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- DNS Audit Tool -->
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 flex flex-col group">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/15 transition-colors duration-500">
+                            <span class="iconify text-emerald-400" data-icon="mdi:dns-outline" data-width="24"></span>
+                        </div>
+                        <span class="text-xs font-medium text-white/50 uppercase tracking-wider">DevOps Tool</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-white leading-snug">DNS Audit Tool</h3>
+                    <p class="mt-3 text-white/65 text-sm font-light leading-relaxed">
+                        A Dockerized DNS auditing application developed using Python and Bash to validate DNS and email authentication records, helping identify configuration issues and improve domain reliability.
+                    </p>
+                    <div class="mt-5 space-y-2">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest block mb-2">Key Features</span>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Automated DNS record validation</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Email authentication verification (SPF, DKIM, DMARC)</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Dockerized deployment</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Git & GitHub version control</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest mb-2 block">Technologies</span>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Python</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Bash</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Docker</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Git</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">GitHub</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Linux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CI/CD Pipeline -->
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 flex flex-col group">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/15 transition-colors duration-500">
+                            <span class="iconify text-emerald-400" data-icon="mdi:pipe" data-width="24"></span>
+                        </div>
+                        <span class="text-xs font-medium text-white/50 uppercase tracking-wider">DevOps</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-white leading-snug">CI/CD Pipeline for Static Website</h3>
+                    <p class="mt-3 text-white/65 text-sm font-light leading-relaxed">
+                        Developed an automated CI/CD pipeline using Jenkins, GitHub, and Docker to streamline the build and deployment process with continuous integration practices.
+                    </p>
+                    <div class="mt-5 space-y-2">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest block mb-2">Key Features</span>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Automated build and deployment</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">GitHub integration with Jenkins</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Docker-based deployment</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Continuous Integration workflow</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest mb-2 block">Technologies</span>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Git</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">GitHub</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Jenkins</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Docker</span>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/5 border border-emerald-500/10 text-[11px] text-emerald-400/80">Linux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paddy Leaf Disease Detection -->
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 flex flex-col group">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center group-hover:bg-emerald-500/10 transition-colors duration-500">
+                            <span class="iconify text-white/60 group-hover:text-emerald-400 transition-colors duration-500" data-icon="mdi:leaf" data-width="24"></span>
+                        </div>
+                        <span class="text-xs font-medium text-white/50 uppercase tracking-wider">Deep Learning</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-white leading-snug">Early Detection & Classification of Paddy Leaf Diseases</h3>
+                    <p class="mt-3 text-white/65 text-sm font-light leading-relaxed">
+                        A web-based deep learning application to detect and classify paddy leaf diseases at an early stage using CNN and Adaptive Gabor Filter techniques.
+                    </p>
+                    <div class="mt-5 space-y-2">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest block mb-2">Key Features</span>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Deep Learning-based disease detection</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">CNN model implementation</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Adaptive Gabor Filter for feature extraction</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Web-based user interface</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest mb-2 block">Technologies</span>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">Python</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">Google Colab</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">HTML</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">CSS</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">JavaScript</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">CNN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Task Reminder App -->
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 flex flex-col group">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center group-hover:bg-emerald-500/10 transition-colors duration-500">
+                            <span class="iconify text-white/60 group-hover:text-emerald-400 transition-colors duration-500" data-icon="mdi:cellphone" data-width="24"></span>
+                        </div>
+                        <span class="text-xs font-medium text-white/50 uppercase tracking-wider">Mobile App</span>
+                    </div>
+                    <h3 class="text-lg font-medium text-white leading-snug">Task Reminder Application</h3>
+                    <p class="mt-3 text-white/65 text-sm font-light leading-relaxed">
+                        An Android application developed to help users manage daily tasks, reminders, and scheduled events with a simple interface for organizing activities.
+                    </p>
+                    <div class="mt-5 space-y-2">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest block mb-2">Key Features</span>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Task and reminder management</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Event scheduling</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">User-friendly interface</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-emerald-500/60 mt-0.5 flex-shrink-0" data-icon="mdi:check" data-width="14"></span>
+                            <span class="text-xs text-white/60">Android-based application</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-white/5">
+                        <span class="text-[10px] text-white/45 uppercase tracking-widest mb-2 block">Technologies</span>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">Java</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">XML</span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 text-[11px] text-white/60">Android Studio</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 6. EXPERIENCE ===== -->
+    <section id="experience" class="py-32 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20 reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">Career Journey</span>
+                <h2 class="mt-4 text-3xl md:text-5xl font-newsreader font-light tracking-tight text-gradient">
+                    Experience
+                </h2>
+            </div>
+
+            <div class="space-y-12">
+
+                <!-- Associate Server Administrator -->
+                <div class="reveal-on-scroll relative pl-16">
+                    <div class="absolute left-0 top-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line"></div>
+                    </div>
+                    <div class="card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-medium text-white">Associate Server Administrator</h3>
+                                <div class="flex items-center gap-3 mt-2">
+                                    <span class="text-emerald-400 font-medium">Vintorix Private Limited</span>
+                                    <span class="text-white/35">|</span>
+                                    <span class="text-white/65 text-sm">Full-time</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm font-medium whitespace-nowrap">
+                                <span class="iconify" data-icon="mdi:calendar" data-width="16"></span>
+                                May 2025 – June 2026
+                            </span>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Managed Linux distribution servers (CentOS, Rocky Linux, and AlmaLinux) for enterprise email infrastructure
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Configured and managed AWS services, including EC2, VPC, S3, Route 53, IAM, and Security Groups
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Deployed and optimized PowerMTA (PMTA) servers to improve email deliverability
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Managed production support tickets by troubleshooting Linux servers, DNS, and email-related issues within SLA timelines
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Maintained MySQL monitoring systems to track email traffic and prevent IP blacklisting
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Monitored server health, performance, and security across production environments
+                            </li>
+                        </ul>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">Linux</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">AWS (EC2, VPC, S3, Route 53)</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">PowerMTA</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">DNS Management</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Associate Lead Engineer -->
+                <div class="reveal-on-scroll relative pl-16">
+                    <div class="absolute left-0 top-1">
+                        <div class="timeline-dot timeline-dot-dim"></div>
+                    </div>
+                    <div class="card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-medium text-white">Associate Lead Engineer</h3>
+                                <div class="flex items-center gap-3 mt-2">
+                                    <span class="text-emerald-400 font-medium">Vintorix Private Limited</span>
+                                    <span class="text-white/35">|</span>
+                                    <span class="text-white/65 text-sm">Full-time</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/65 text-sm font-medium whitespace-nowrap">
+                                <span class="iconify" data-icon="mdi:calendar" data-width="16"></span>
+                                Aug 2024 – May 2025
+                            </span>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Managed DNS records including A, MX, TXT, SPF, and DKIM for client domains
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Provided technical support for Linux and Windows production environments
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Assisted in Linux server administration to ensure reliable email and application services
+                            </li>
+                        </ul>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">DNS Management</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">Linux</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">Windows</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">Technical Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BSNL Internship -->
+                <div class="reveal-on-scroll relative pl-16">
+                    <div class="absolute left-0 top-1">
+                        <div class="timeline-dot timeline-dot-dim"></div>
+                    </div>
+                    <div class="card-hover bg-white/[0.02] rounded-3xl p-8 md:p-10">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-medium text-white">Internship Trainee</h3>
+                                <div class="flex items-center gap-3 mt-2">
+                                    <span class="text-emerald-400 font-medium">BSNL</span>
+                                    <span class="text-white/35">|</span>
+                                    <span class="text-white/65 text-sm">Thoothukudi, Tamil Nadu</span>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/65 text-sm font-medium whitespace-nowrap">
+                                <span class="iconify" data-icon="mdi:calendar" data-width="16"></span>
+                                Feb 2023 – Mar 2023
+                            </span>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Gained exposure to telecom network infrastructure and operations
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Learned basics of optical fiber communication (OFC) and data transmission
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Understood wired & wireless communication media
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Studied mobile communication technologies (1G–5G)
+                            </li>
+                            <li class="flex items-start gap-3 text-white/75 font-light leading-relaxed">
+                                <span class="iconify text-emerald-500/60 mt-1 flex-shrink-0" data-icon="mdi:chevron-right" data-width="18"></span>
+                                Observed network architecture and real-time system operations
+                            </li>
+                        </ul>
+                        <div class="mt-6 flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">Telecom Infrastructure</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">OFC</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 text-xs text-white/60">Network Architecture</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        <!-- ===== 7. CERTIFICATIONS ===== -->
+    <section id="certifications" class="py-32 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20 reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">Credentials</span>
+                <h2 class="mt-4 text-3xl md:text-5xl font-newsreader font-light tracking-tight text-gradient">
+                    Certifications
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 group">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-500/15 transition-colors duration-500">
+                            <span class="iconify text-emerald-400" data-icon="mdi:certificate" data-width="28"></span>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-medium text-white">CCNA v7</h3>
+                            <p class="text-white/65 text-sm mt-1">Introduction to Networks</p>
+                            <div class="mt-4 space-y-2">
+                                <div class="flex items-center gap-2 text-white/55 text-xs">
+                                    <span class="iconify" data-icon="mdi:domain" data-width="14"></span>
+                                    <span>Cisco Networking Academy</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-white/55 text-xs">
+                                    <span class="iconify" data-icon="mdi:calendar-check" data-width="14"></span>
+                                    <span>May 2023</span>
+                                </div>
+                            </div>
+                            <div class="mt-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-medium">
+                                <span class="iconify" data-icon="mdi:check-circle" data-width="14"></span>
+                                Verified
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 group">
+                    <div class="flex items-start gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-500/15 transition-colors duration-500">
+                            <span class="iconify text-emerald-400" data-icon="mdi:infinity" data-width="28"></span>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-medium text-white">DevOps</h3>
+                            <p class="text-white/65 text-sm mt-1">Basic Concepts of DevOps</p>
+                            <div class="mt-4 space-y-2">
+                                <div class="flex items-center gap-2 text-white/55 text-xs">
+                                    <span class="iconify" data-icon="mdi:domain" data-width="14"></span>
+                                    <span>GUVI | HCL Technologies</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-white/55 text-xs">
+                                    <span class="iconify" data-icon="mdi:calendar-check" data-width="14"></span>
+                                    <span>2024</span>
+                                </div>
+                            </div>
+                            <div class="mt-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-medium">
+                                <span class="iconify" data-icon="mdi:check-circle" data-width="14"></span>
+                                Verified
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 8. CONTACT ===== -->
+    <section id="contact" class="py-32 px-6 relative">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-xs font-medium text-emerald-400 uppercase tracking-widest">Let's Connect</span>
+                <h2 class="mt-4 text-3xl md:text-5xl font-newsreader font-light tracking-tight text-gradient">
+                    Contact
+                </h2>
+                <p class="mt-4 text-white/65 font-light max-w-lg mx-auto">
+                    I'm always open to new opportunities, collaborations, or just a friendly conversation about infrastructure and DevOps.
+                </p>
+            </div>
+
+            <div class="reveal-on-scroll card-hover bg-white/[0.02] rounded-3xl p-8 md:p-12 glow-emerald">
+                <div class="space-y-4 mb-10">
+                    <a href="mailto:ashvinidurai600@gmail.com" class="contact-link flex items-center gap-4 p-4 rounded-2xl bg-white/[0.03] border border-white/5 group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-500/15 transition-colors">
+                            <span class="iconify text-emerald-400" data-icon="mdi:email-outline" data-width="22"></span>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="text-xs text-white/50 uppercase tracking-wider">Email</div>
+                            <div class="text-white/75 group-hover:text-white transition-colors truncate">ashvinidurai600@gmail.com</div>
+                        </div>
+                        <span class="iconify text-white/30 group-hover:text-emerald-400 group-hover:translate-x-1 transition-all duration-300" data-icon="mdi:arrow-right" data-width="18"></span>
+                    </a>
+
+                    <a href="tel:+919500929184" class="contact-link flex items-center gap-4 p-4 rounded-2xl bg-white/[0.03] border border-white/5 group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-500/15 transition-colors">
+                            <span class="iconify text-emerald-400" data-icon="mdi:phone-outline" data-width="22"></span>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="text-xs text-white/50 uppercase tracking-wider">Phone</div>
+                            <div class="text-white/75 group-hover:text-white transition-colors">+91 95009 29184</div>
+                        </div>
+                        <span class="iconify text-white/30 group-hover:text-emerald-400 group-hover:translate-x-1 transition-all duration-300" data-icon="mdi:arrow-right" data-width="18"></span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/ashvini10" target="_blank" class="contact-link flex items-center gap-4 p-4 rounded-2xl bg-white/[0.03] border border-white/5 group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-500/15 transition-colors">
+                            <span class="iconify text-emerald-400" data-icon="mdi:linkedin" data-width="22"></span>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="text-xs text-white/50 uppercase tracking-wider">LinkedIn</div>
+                            <div class="text-white/75 group-hover:text-white transition-colors">linkedin.com/in/ashvini10</div>
+                        </div>
+                        <span class="iconify text-white/30 group-hover:text-emerald-400 group-hover:translate-x-1 transition-all duration-300" data-icon="mdi:open-in-new" data-width="18"></span>
+                    </a>
+                </div>
+
+                <form id="contactForm" class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Your Name" required
+                               class="form-input w-full px-5 py-4 rounded-2xl bg-white/[0.03] border border-white/10 text-white placeholder:text-white/35 text-sm">
+                        <input type="email" placeholder="Your Email" required
+                               class="form-input w-full px-5 py-4 rounded-2xl bg-white/[0.03] border border-white/10 text-white placeholder:text-white/35 text-sm">
+                    </div>
+                    <input type="text" placeholder="Subject"
+                           class="form-input w-full px-5 py-4 rounded-2xl bg-white/[0.03] border border-white/10 text-white placeholder:text-white/35 text-sm">
+                    <textarea placeholder="Your Message" rows="4" required
+                              class="form-input w-full px-5 py-4 rounded-2xl bg-white/[0.03] border border-white/10 text-white placeholder:text-white/35 text-sm resize-none"></textarea>
+                    <button type="submit"
+                            class="submit-btn w-full py-4 bg-emerald-500 text-black font-medium rounded-2xl text-sm flex items-center justify-center gap-2">
+                        Send Message
+                        <span class="iconify" data-icon="mdi:send" data-width="18"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="py-12 px-6 border-t border-white/5">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center">
+                    <span class="text-black font-semibold text-sm">A</span>
+                </div>
+                <span class="text-white/55 text-sm">Ashvini A</span>
+            </div>
+            <p class="text-white/40 text-sm font-light">
+                &copy; 2025 Ashvini A. Crafted with precision.
+            </p>
+            <div class="flex items-center gap-3">
+                <a href="https://www.linkedin.com/in/ashvini10" target="_blank" class="footer-social w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50">
+                    <span class="iconify" data-icon="mdi:linkedin" data-width="18"></span>
+                </a>
+                <a href="mailto:ashvinidurai600@gmail.com" class="footer-social w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50">
+                    <span class="iconify" data-icon="mdi:email-outline" data-width="18"></span>
+                </a>
+                <a href="https://github.com/ashvini10" target="_blank" class="footer-social w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/50">
+                    <span class="iconify" data-icon="mdi:github" data-width="18"></span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast">
+        <div class="flex items-center gap-3">
+            <span class="iconify" data-icon="mdi:check-circle" data-width="20"></span>
+            <span class="text-sm font-medium">Message sent successfully!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

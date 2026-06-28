@@ -1,0 +1,320 @@
+/* ===========================
+   BASE & RESET
+   =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #020202;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #020202;
+}
+::-webkit-scrollbar-thumb {
+    background: #10b981;
+    border-radius: 3px;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===========================
+   DECORATIVE BACKGROUND
+   =========================== */
+.bg-grid {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+
+/* ===========================
+   TEXT GRADIENT
+   =========================== */
+.text-gradient {
+    background: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0.6) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===========================
+   NAVIGATION
+   =========================== */
+.nav-glass {
+    background: rgba(2, 2, 2, 0.8);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.nav-link.active {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===========================
+   HERO ANIMATIONS
+   =========================== */
+@keyframes clip-reveal-up {
+    0% {
+        clip-path: inset(100% 0 0 0);
+        transform: translateY(40px);
+    }
+    100% {
+        clip-path: inset(0 0 0 0);
+        transform: translateY(0);
+    }
+}
+
+.clip-reveal {
+    animation: clip-reveal-up 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.clip-delay-1 { animation-delay: 100ms; }
+.clip-delay-2 { animation-delay: 200ms; }
+.clip-delay-3 { animation-delay: 300ms; }
+.clip-delay-5 { animation-delay: 500ms; }
+
+/* ===========================
+   STATUS DOT
+   =========================== */
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.8);
+}
+
+@keyframes pulse-ring {
+    0% {
+        transform: scale(1);
+        opacity: 0.4;
+    }
+    100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
+.pulse-ring {
+    position: relative;
+}
+
+.pulse-ring::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    border: 1px solid #10b981;
+    animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ===========================
+   SCROLL REVEAL
+   =========================== */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===========================
+   CARDS
+   =========================== */
+.card-hover {
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    border-color: rgba(16, 185, 129, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 60px rgba(16, 185, 129, 0.08);
+}
+
+/* ===========================
+   GLOW
+   =========================== */
+.glow-emerald {
+    box-shadow: 0 0 60px rgba(16, 185, 129, 0.15), 0 0 120px rgba(16, 185, 129, 0.05);
+}
+
+/* ===========================
+   TIMELINE
+   =========================== */
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #10b981;
+    border: 2px solid #020202;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+    flex-shrink: 0;
+}
+
+.timeline-dot-dim {
+    background: rgba(16, 185, 129, 0.5);
+}
+
+.timeline-line {
+    position: absolute;
+    left: 23px;
+    top: 48px;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, rgba(16, 185, 129, 0.4), transparent);
+}
+
+/* ===========================
+   SKILL BARS
+   =========================== */
+.skill-bar-bg {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 999px;
+    height: 6px;
+}
+
+.skill-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(to right, #10b981, #34d399);
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+    transform-origin: left;
+    transform: scaleX(0);
+    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skill-bar-fill.animate {
+    transform: scaleX(1);
+}
+
+/* ===========================
+   TOOL CHIPS
+   =========================== */
+.tool-chip {
+    transition: border-color 0.3s ease;
+}
+
+.tool-chip:hover {
+    border-color: rgba(16, 185, 129, 0.2);
+}
+
+/* ===========================
+   SOFT SKILL CHIPS
+   =========================== */
+.soft-skill-chip {
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.soft-skill-chip:hover {
+    border-color: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
+
+/* ===========================
+   CONTACT LINKS
+   =========================== */
+.contact-link {
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    border-color: rgba(16, 185, 129, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===========================
+   FORM INPUTS
+   =========================== */
+.form-input {
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-input:focus {
+    border-color: rgba(16, 185, 129, 0.4);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===========================
+   SUBMIT BUTTON
+   =========================== */
+.submit-btn {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.submit-btn:hover {
+    background: #34d399;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
+}
+
+/* ===========================
+   FOOTER SOCIAL ICONS
+   =========================== */
+.footer-social {
+    transition: all 0.3s ease;
+}
+
+.footer-social:hover {
+    color: #34d399;
+    border-color: rgba(16, 185, 129, 0.3);
+}
+
+/* ===========================
+   TOAST
+   =========================== */
+.toast {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 9999;
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    backdrop-filter: blur(12px);
+    color: #34d399;
+    transform: translateY(120%);
+    opacity: 0;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toast.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* ===========================
+   RESPONSIVE ADJUSTMENTS
+   =========================== */
+@media (max-width: 768px) {
+    .toast {
+        bottom: 6rem;
+        left: 1rem;
+        right: 1rem;
+    }
+}
